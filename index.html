@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List </title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+          crossorigin="anonymous"
+          referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="todo-app">
+
+            <h1> To-Do List </h1>
+
+            <div class="stats-wrapper">
+
+                <div class="stat-container">
+
+                    <h3>Keep Going! </h3>
+
+                    <div id="progressbar">
+                        <div class="progress"></div>
+                    </div>
+
+                </div>
+
+                <div class="stats-number">
+                    <p id="numbers">0/0</p>
+                </div>
+
+            </div>
+
+            <form class="input-area">
+
+                <input
+                    id="task-input"
+                    type="text"
+                    placeholder="What's your next goal? ✨"
+                    autocomplete="off"
+                    required>
+
+                <button id="add-task-bt" type="submit">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+
+            </form>
+
+            <div class="todos-container">
+
+                <ul id="task-list"></ul>
+
+               <img
+    id="empty-image"
+    class="empty"
+    src="images/bow.png"
+    alt="No Tasks">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@4.3.1/tsparticles.confetti.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
