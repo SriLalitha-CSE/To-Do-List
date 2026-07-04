@@ -25,12 +25,6 @@ HTML • CSS • JavaScript
 
 ---
 
-## 📸 Preview
-
-![App Screenshot](images/screenshot.jpg.png)
-
----
-
 ## 🛠️ Tech Stack
 
 - HTML5  
