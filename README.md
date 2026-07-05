@@ -55,7 +55,7 @@ ToDo-App/
 
 1. Open `index.html`  
 2. Start adding your tasks  
-3. Stay productive & aesthetic ✨
+3. Stay productive & aesthetic .
 
 
 
